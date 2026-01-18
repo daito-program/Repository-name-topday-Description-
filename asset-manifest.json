@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Repository-name-topday-Description-/static/css/main.e6c13ad2.css",
+    "main.js": "/Repository-name-topday-Description-/static/js/main.fbb63a84.js",
+    "static/js/453.a3648a23.chunk.js": "/Repository-name-topday-Description-/static/js/453.a3648a23.chunk.js",
+    "index.html": "/Repository-name-topday-Description-/index.html",
+    "main.e6c13ad2.css.map": "/Repository-name-topday-Description-/static/css/main.e6c13ad2.css.map",
+    "main.fbb63a84.js.map": "/Repository-name-topday-Description-/static/js/main.fbb63a84.js.map",
+    "453.a3648a23.chunk.js.map": "/Repository-name-topday-Description-/static/js/453.a3648a23.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.fbb63a84.js"
+  ]
+}
